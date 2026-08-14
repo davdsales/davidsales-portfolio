@@ -156,7 +156,7 @@ function App() {
               rel="noopener noreferrer" 
               className="btn-tag"
             >
-              💼 LinkedIn
+              LinkedIn
             </a>
 
             <a 
@@ -165,14 +165,14 @@ function App() {
               rel="noopener noreferrer" 
               className="btn-tag"
             >
-              🐙 GitHub
+              GitHub
             </a>
 
             <a 
               href="mailto:davidevertonsales@gmail.com" 
               className="btn-tag"
             >
-              ✉️ E-mail
+              E-mail
             </a>
             
             <a 

@@ -10,23 +10,23 @@ export const conteudos = {
     btnIdioma: "🌐 EN",
 
     nome: "David Everton da Silva Sales",
-    tituloSobre: "📍Sobre mim",
+    tituloSobre: "Sobre mim",
     textoSobre: (
       <>
         Sou um <b>radialista</b> de formação apaixonado por cinema e pelo universo do audiovisual, especialmente pela forma como histórias ganham vida através de imagens. Atualmente, sou estudante do segundo semestre do curso de <b>Sistemas da Informação na UFPE.</b>
       </>
     ),
-    tituloSocial: "💻Além das telas",
+    tituloSocial: "Além das telas",
     textoSocial: "Nos tempos livres, faço crochê, bordado livre e, atualmente, estou aprendendo tricô. Gosto de ver imagens se formando ponto a ponto, com calma e atenção nos detalhes.",
     tituloInteresses: "Interesses",
     interesses: ["UX/UI Design", "Comunicação", "Qualidade", "Dados"],
 
-    tituloFormacao: "📚Formação",
-    curso1: "💻Sistemas de Informação",
-    curso2: "🎬Rádio, TV e Internet",
+    tituloFormacao: "Formação",
+    curso1: "Sistemas de Informação",
+    curso2: "Rádio, TV e Internet",
     ufpe: "Universidade Federal de Pernambuco - UFPE",
 
-    tituloProjetos: "👨‍💻Projetos de Tecnologia",
+    tituloProjetos: "Projetos de Tecnologia",
     tagDestelado: "INTRODUÇÃO À PROGRAMAÇÃO",
     descDestelado: (
       <>
@@ -42,7 +42,7 @@ export const conteudos = {
     ),
     btnCuidar: "Baixe o protótipo",
 
-    tituloExperiencia: "💻Experiência profissional",
+    tituloExperiencia: "Experiência profissional",
     exp1Cargo: "Editor audiovisual | Estagiário - Nov. 2023 - Set. 2024 | Terceirizado - Out. 2024 - Atual",
     exp1Desc: "Auxilio na edição de áudios, vídeos e outras produções institucionais; Auxilio na narração de programas, áudios, vídeos, apresentações e suporte a fotografia institucional; Auxilio na publicação de conteúdo nas plataformas Intranet e site; Auxilio na atividade de \"visitação a unidade fabril\" para cobertura de eventos e outras ações de comunicação.",
     exp2Cargo: "Editor audiovisual | Estagiário - Jun. 2023 - Nov. 2023",
@@ -52,11 +52,11 @@ export const conteudos = {
     exp4Cargo: "Social Media | Estagiário - Jan. 2021 - Ago. 2021",
     exp4Desc: "Atuando no planejamento, produção, programação de postagens na plataforma MLABS, Etus e Estúdio de Criação do Facebook, e monitoramento das redes sociais dos clientes.",
 
-    tituloHabilidades: "⚙️Habilidades técnicas",
+    tituloHabilidades: "Habilidades técnicas",
     habilidades: ["Python", "Design Thinking", "Pacote Adobe", "WordPress", "Figma"],
 
-    tituloContatos: "📥 Contatos",
-    btnPortfolio: "✉️ Portfólio de Comunicação"
+    tituloContatos: "Contatos",
+    btnPortfolio: "Portfólio de Comunicação"
   },
 
   en: {
@@ -70,23 +70,23 @@ export const conteudos = {
     btnIdioma: "🌐 PT",
 
     nome: "David Everton da Silva Sales",
-    tituloSobre: "📍About me",
+    tituloSobre: "About me",
     textoSobre: (
       <>
         I have a <b>communication degree</b> and a passion for cinema and the audiovisual universe, especially how stories come to life through images. Currently, I am a second-semester <b>Information Systems student at UFPE.</b>
       </>
     ),
-    tituloSocial: "💻Beyond the screen",
+    tituloSocial: "Beyond the screen",
     textoSocial: "In my free time, I do crochet, freehand embroidery, and I'm currently learning to knit. I enjoy watching images form point by point, with patience and attention to detail.",
     tituloInteresses: "Interests",
     interesses: ["UX/UI Design", "Communication", "Quality", "Data"],
 
-    tituloFormacao: "📚Education",
-    curso1: "💻Information Systems",
-    curso2: "🎬Radio, TV and Internet",
+    tituloFormacao: "Education",
+    curso1: "Information Systems",
+    curso2: "Radio, TV and Internet",
     ufpe: "Federal University of Pernambuco - UFPE",
 
-    tituloProjetos: "👨‍💻Tech Projects",
+    tituloProjetos: "Tech Projects",
     tagDestelado: "INTRODUCTION TO PROGRAMMING",
     descDestelado: (
       <>
@@ -102,7 +102,7 @@ export const conteudos = {
     ),
     btnCuidar: "Download prototype",
 
-    tituloExperiencia: "💻Professional Experience",
+    tituloExperiencia: "Professional Experience",
     exp1Cargo: "Audiovisual Editor | Intern - Nov 2023 - Sep 2024 | Contractor - Oct 2024 - Present",
     exp1Desc: "Assisting in audio and video editing and institutional productions; supporting narration for programs, videos, presentations, and institutional photography; publishing content on the Intranet and website; supporting factory visits for event coverage and communication initiatives.",
     exp2Cargo: "Audiovisual Editor | Intern - Jun 2023 - Nov 2023",
@@ -112,10 +112,10 @@ export const conteudos = {
     exp4Cargo: "Social Media | Intern - Jan 2021 - Aug 2021",
     exp4Desc: "Planning, producing, and scheduling posts on MLABS, Etus, and Facebook Creator Studio, as well as monitoring client social media accounts.",
 
-    tituloHabilidades: "⚙️Technical Skills",
+    tituloHabilidades: "Technical Skills",
     habilidades: ["Python", "Design Thinking", "Adobe Suite", "WordPress", "Figma"],
 
-    tituloContatos: "📥 Contact",
-    btnPortfolio: "✉️ Communication Portfolio"
+    tituloContatos: "Contact",
+    btnPortfolio: "Communication Portfolio"
   }
 }

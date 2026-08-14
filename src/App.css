@@ -1,0 +1,213 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  background-color: #141414;
+  border-bottom: 1px solid var(--border);
+  padding: 16px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+}
+
+.logo-site {
+  font-weight: bold;
+  font-size: 18px;
+  color: var(--text-h);
+}
+
+.navbar nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.navbar a {
+  color: var(--text-h, #ffffff);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.navbar a:hover {
+  opacity: 0.7;
+}
+
+.btn-idioma {
+  background: var(--social-bg);
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+@media (max-width: 1024px) {
+  .navbar {
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .navbar nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+}
+
+.projeto-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tag-disciplina {
+  font-size: 12px;                 
+  background-color: var(--border);  
+  color: var(--text-h);          
+  padding: 3px 8px;             
+  border-radius: 12px;           
+  font-weight: 500;
+}
+
+.btn-tag {
+  color: var(--text-h);
+  font-size: 16px;
+  border-radius: 6px;
+  background: var(--social-bg);
+  padding: 8px 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  transition: box-shadow 0.3s, transform 0.2s;
+}
+
+.btn-tag:hover {
+  box-shadow: var(--shadow);
+}
+
+#centro {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  place-content: left;
+  place-items: left;
+  flex-grow: 1;
+
+  @media (max-width: 1024px) {
+    padding: 32px 20px 24px;
+    gap: 18px;
+  }
+}
+
+#apresentacao {
+  display: flex;
+  border-top: 1px solid var(--border);
+  text-align: left;
+
+  & > div {
+    flex: 1 1 0;
+    padding: 32px;
+    @media (max-width: 1024px) {
+      padding: 24px 20px;
+    }
+  }
+
+  @media (max-width: 1024px) {
+    flex-direction: column;
+    text-align: left;
+  }
+}
+
+#sobre-mim {
+  border-right: 1px solid var(--border);
+
+  @media (max-width: 1024px) {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+}
+
+#apresentacao ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 8px;
+  margin: 32px 0 0;
+
+  @media (max-width: 1024px) {
+    margin-top: 20px;
+    flex-wrap: wrap;
+    justify-content: left;
+
+    li {
+      flex: 1 1 calc(50% - 8px);
+    }
+
+    a {
+      width: 100%;
+      box-sizing: border-box;
+    }
+  }
+}
+
+
+#habilidades-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;   
+  display: flex;  
+  flex-wrap: wrap;
+  gap: 10px;     
+}
+
+#formacao, #experiencia, #projetos, #contatos, #habilidades {
+  display: flex;
+  border-top: 1px solid var(--border);
+  text-align: left;
+
+  & > div {
+    flex: 1;
+    padding: 32px;
+    @media (max-width: 1024px) {
+      padding: 24px 20px;
+    }
+  }
+
+  @media (max-width: 1024px) {
+    flex-direction: column;
+    text-align: left;
+  }
+}
+
+.contatos-botoes {
+  display: flex;
+  gap: 12px;
+}
+
+
+
+.item-card {
+  margin-bottom: 32px;
+}
+
+.item-card:last-child {
+  margin-bottom: 0;
+}
+
+#spacer {
+  height: 88px;
+  border-top: 1px solid var(--border);
+  @media (max-width: 1024px) {
+    height: 48px;
+  }
+}
